@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Merriweather", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+
+.shape{
+    position: absolute;
+    top: 6rem;
+    right: 18rem;
+    width: 22%;
+    height: 40rem;
+    background: #FF004D;
+background: linear-gradient(90deg,rgba(255, 0, 77, 0.5) 0%, rgba(31, 47, 152, 0.18) 100%);background: linear-gradient(90deg,rgba(255, 0, 77, 0.11) 0%, rgba(31, 47, 152, 0.18) 100%);
+    z-index: -1;
+}
+
+.logo_name{
+    font-family: "Story Script", sans-serif;
+}
+.title , .gradient{
+    background: #2203FF;
+    background: linear-gradient(to right, #2203FF 0%, #C40D60 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.desc{
+    font-family: "Roboto", sans-serif;
+}
+
+
+/* Mobile */
+@media screen and (max-width: 645px) {
+    /* .shape {
+        top: 4rem;
+        right: 1rem;   
+        width: 0;    
+        height: 20rem; 
+    } */
+
+    .recommended{
+        flex-direction: column;
+    }
+    
+
+    
+}
+
+@media screen and (min-width: 0px) and (max-width: 1315px) {
+    .shape {
+        top: 4rem;
+        right: 1rem;   /* bring it inside screen */
+        width: 0;    /* visible width */
+        height: 40rem; /* smaller height */
+    }
+    
+}
+
+/* @media screen and (min-width: 1000px)  {
+    .shape {
+        top: 8rem;
+        right: 5rem;   
+        width: 20%;    
+        height: 22rem; 
+    }
+    
+} */
+
+/* .shape {
+    transition: all 0.5s ease-in-out;
+} */

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="node_modules/@emailjs/browser/dist/email.min.js" />
+    <script type="text/javascript"
+                src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+        </script>
+        <script type="text/javascript">
+        (function(){
+            emailjs.init({
+                publicKey: "yqadlBFUIu8B_3zV1",
+            });
+        })();
+    </script>
+    <link rel="stylesheet" href="node_modules/bootstrap-icons/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto&family=Story+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-black text-white">
+
+    <nav class="navbar navbar-expand-lg bg-black  mb-4 bg-dark " data-bs-theme="dark">
+            <div class="container-fluid mx-auto w-75">
+                <a class="navbar-brand logo_name fs-2" href="#"><i class="bi bi-film pe-3"></i> MovieVerse</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse  " id="navbarNav">
+                <ul class="navbar-nav  justify-content-end w-100  gap-5 fs-5">
+                    <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="#">Explore</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="#">TV Shows</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="contact_us.html">contact us</a>
+                    </li>
+                    
+                </ul>
+                </div>
+            </div>
+        </nav>
+
+        
+        <div class="container">
+            <div class="row d-flex justify-content-evenly align-items-center gap-5">
+                <div class="col-12 col-md-4 mt-5 p-2 ">
+                    <h2 class="pb-3 fs-1">Contact Me</h2>
+                    <p class="fs-5"><i class="bi bi-envelope-fill pe-2"></i> <a href="mailto:mariammamdouh977@gmail.com" class="fs-5">mariammamdouh977@gmail.com</a></p>
+                    <p class="fs-5"><i class="bi bi-telephone-fill pe-2"></i> +20 109 109 1095</p>
+                    <p class="fs-5"><i class="bi bi-github pe-2"></i><a href="https://github.com/mariammamdouh977" class="fs-5">mariammamdouh977</a></p>
+                    <p class="fs-5"><i class="bi bi-linkedin pe-2"></i><a href="https://www.linkedin.com/in/mariammamdouh-webdeveloper/">Mariam Mamdouh</a></p>
+                </div>
+    
+            <div class="col-12 col-md-5 contact-form mt-5 p-2">
+                    <div>
+                        <h2 class="gradient fs-1">I'd love to hear from you!</h2>
+                        <p class="fs-5">If you have any questions, suggestions, or just want to say hello, feel free to reach out to me using the form below.</p>
+                    </div>
+                        
+                    <form class="d-flex flex-column gap-2 align-items-start ">
+                        <label for="name" class="fs-5">Name:</label>
+                        <input class="fs-5 p-1" type="text" id="name" name="name" required>
+                        
+                        <label for="email" class="fs-5">Email:</label>
+                        <input class="fs-5 p-1 " type="email" id="email" name="email" required>
+
+                        <label for="subject" class="fs-5">Subject:</label>
+                        <input class="fs-5 p-1 " type="text" id="subject" name="subject" required>
+                        
+                        
+                        <label for="message" class="fs-5">Message:</label>
+                        <textarea id="message" name="message" rows="5" cols="40" required></textarea>
+                        
+                        <input type="submit" id="send" value="Send" class="fs-5 btn btn-outline-primary">
+                    </form>
+                </div>
+            </div>
+        </div>
+       
+    
+    
+    
+
+    <script src="node_modules/@popperjs/core/dist/umd/popper.min.js" ></script>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/contact_us.js"></script>
+</body>
+</html>
